@@ -1,4 +1,4 @@
-[[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1B365D&center=false&vCenter=false&width=520&lines=IT+Support+%26+Service+Desk;Junior+Application+Support;Master+of+IT+Graduate+(ACU])](https://git.io/typing-svg)
+[[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1B365D&center=false&vCenter=false&width=520&lines=IT+Support+%26+Service+Desk;Junior+Application+Support;Master+of+IT+Graduate+%28ACU%29]](https://git.io/typing-svg)
 
 Master of Information Technology graduate (Australian Catholic University) based in **Adelaide, South Australia**, targeting **Level 1 Service Desk, IT Support, ICT Support, and Junior Application Support** roles.
 
@@ -33,9 +33,9 @@ I bring hands-on lab and project experience in Windows 10/11 troubleshooting, Ac
 ### Tech Stack & Certifications
 
 **IT Support, Cloud & Microsoft**
-[https://img.shields.io/badge/Azure_(AZ--900]-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-[https://img.shields.io/badge/Power_Platform_(PL--900]-742774?style=for-the-badge&logo=powerapps&logoColor=white)
-[https://img.shields.io/badge/Azure_AI_(AI--900]-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+[https://img.shields.io/badge/Azure_AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white]
+[https://img.shields.io/badge/Power_Platform_PL--900-742774?style=for-the-badge&logo=powerapps&logoColor=white]
+[https://img.shields.io/badge/Azure_AI_AI--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white]
 [https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white]
 [https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white]
 [https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white]
