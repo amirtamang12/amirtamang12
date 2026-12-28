@@ -1,4 +1,4 @@
-[[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1B365D&center=false&vCenter=false&width=520&lines=IT+Support+%26+Service+Desk;Junior+Application+Support;Master+of+IT+Graduate+%28ACU%29]](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2496ED&center=false&vCenter=false&width=520&lines=IT+Support+%26+Service+Desk;Junior+Application+Support;Master+of+IT+Graduate+%28ACU%29" alt="Typing SVG" /></a>
 
 Master of Information Technology graduate (Australian Catholic University) based in **Adelaide, South Australia**, targeting **Level 1 Service Desk, IT Support, ICT Support, and Junior Application Support** roles.
 
@@ -9,7 +9,7 @@ I bring hands-on lab and project experience in Windows 10/11 troubleshooting, Ac
 
 [LinkedIn](https://www.linkedin.com/in/amiryonjantamang/) | [Portfolio Website](https://amirtamang12.github.io/Portfolio/) | [Email](mailto:amir.yonjan12@gmail.com)
 
-[https://komarev.com/ghpvc/?username=amirtamang12&style=flat-square&color=1B365D]
+<p><img src="https://komarev.com/ghpvc/?username=amirtamang12&style=flat-square&color=2496ED" alt="Visitor Count" /></p>
 
 ---
 
@@ -33,36 +33,47 @@ I bring hands-on lab and project experience in Windows 10/11 troubleshooting, Ac
 ### Tech Stack & Certifications
 
 **IT Support, Cloud & Microsoft**
-[https://img.shields.io/badge/Azure_AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white]
-[https://img.shields.io/badge/Power_Platform_PL--900-742774?style=for-the-badge&logo=powerapps&logoColor=white]
-[https://img.shields.io/badge/Azure_AI_AI--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white]
-[https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white]
-[https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white]
-[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white]
+
+<p>
+  <img src="https://img.shields.io/badge/Azure_AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AZ-900" />
+  <img src="https://img.shields.io/badge/Power_Platform_PL--900-742774?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Platform PL-900" />
+  <img src="https://img.shields.io/badge/Azure_AI_AI--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI-900" />
+  <img src="https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11" />
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft 365" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</p>
 
 **Languages, Data & Tools**
-[https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white]
-[https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white]
-[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
-[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white]
-[https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white]
-[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black]
-[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white]
-[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white]
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
 ---
 
 ### GitHub Stats
 
-[https://github-readme-streak-stats.herokuapp.com/?user=amirtamang12&theme=dark&hide_border=true]
-
-[https://github-readme-stats.shion.dev/api/top-langs/?username=amirtamang12&layout=compact&theme=dark&hide_border=true]
-
-[https://github-readme-stats.shion.dev/api?username=amirtamang12&show_icons=true&hide_border=true&theme=default]
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amirtamang12&theme=dark&hide_border=true" alt="Amir's GitHub Streak" />
+</p>
+<p>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=amirtamang12&layout=compact&theme=dark&hide_border=true" alt="Amir's Top Languages" />
+</p>
+<p>
+  <img src="https://github-readme-stats.shion.dev/api?username=amirtamang12&show_icons=true&hide_border=true&theme=dark" alt="Amir's GitHub Stats" />
+</p>
 
 ### My Contribution Snake
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amirtamang12/amirtamang12/output/github-contribution-grid-snake-dark.svg">
