@@ -1,23 +1,68 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2496ED&center=false&vCenter=false&width=500&lines=Software+Engineer;Data+Analyst;Machine+Learning+Enthusiast)](https://git.io/typing-svg)
+[[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1B365D&center=false&vCenter=false&width=520&lines=IT+Support+%26+Service+Desk;Junior+Application+Support;Master+of+IT+Graduate+(ACU])](https://git.io/typing-svg)
 
-Currently pursuing a Master's degree in Information Technology in Sydney, I build scalable web architectures, data-driven predictive models, and containerized deployments. My work bridges complex backend engineering with intuitive front-end design, alongside a strong focus on machine learning, computer vision, and data analytics.
+Master of Information Technology graduate (Australian Catholic University) based in **Adelaide, South Australia**, targeting **Level 1 Service Desk, IT Support, ICT Support, and Junior Application Support** roles.
 
-[LinkedIn](https://www.linkedin.com/in/amiryonjantamang/) | [Portfolio Website](https://amirtamang12.github.io/Portfolio/)
+I bring hands-on lab and project experience in Windows 10/11 troubleshooting, Active Directory, Microsoft 365, SQL Server (SSMS), and TCP/IP networking, backed by three Microsoft certifications (**AZ-900, PL-900, AI-900**) and practical experience building full-stack web applications and documenting technical issues clearly.
 
-![Visitor Count](https://komarev.com/ghpvc/?username=amirtamang12&style=flat-square&color=blue)
+- **Location:** Adelaide, SA (Full-time Australian work rights, Subclass 485 valid through September 2028)
+- **Availability:** Immediate | Full SA Driver's Licence | Own Transport
+
+[LinkedIn](https://www.linkedin.com/in/amiryonjantamang/) | [Portfolio Website](https://amirtamang12.github.io/Portfolio/) | [Email](mailto:amir.yonjan12@gmail.com)
+
+[https://komarev.com/ghpvc/?username=amirtamang12&style=flat-square&color=1B365D]
+
 ---
+
+### Featured Projects
+
+- **[Tech Asset Checkout System](https://github.com/amirtamang12/Tech-Asset-Checkout-System):** Full-stack IT asset tracking web app built with ASP.NET Core Razor Pages, Entity Framework, SQL Server, and Tailwind CSS, featuring role-based Identity authentication and inventory checkout workflows.
+- **[System Architecture & Business Reports](https://github.com/amirtamang12/academic-architecture-reports):** Technical documentation covering cloud migration planning, cybersecurity risk analysis, and software engineering architecture.
+- **[Smart Collections Desktop App](https://github.com/amirtamang12/Smart-Collections-Desktop-App):** Media and notes management desktop application built in Java with a JavaFX UI and structured object-oriented architecture.
+- **[Dockerized E-Commerce Platform](https://github.com/amirtamang12/Dockerized-ECommerce-Pets-Platform):** Full-stack PHP/MySQL e-commerce platform packaged with Docker Compose for reproducible local environments.
+
+### Academic & AI/ML Projects
+
+- **[Multimodal AI Resume Screener](https://github.com/amirtamang12/AI-Video-and-Text-Resume-Screener):** AI-powered screening system processing both text documents and video inputs for automated candidate ranking.
+- **[YOLOv5 Deep Learning Object Detection](https://github.com/amirtamang12/YOLOv5-Deep-Learning-Object-Detection):** Computer vision pipeline using PyTorch, transfer learning, and custom dataset annotations.
+- **[Healthcare Predictive Analytics Models](https://github.com/amirtamang12/Healthcare-Predictive-Analytics-Models):** Machine learning pipeline using Decision Trees and Logistic Regression to predict heart disease risk with EDA and ethical AI evaluation.
+- **[Master's Projects Portfolio](https://github.com/amirtamang12/Masters-Projects-Portfolio):** Coursework covering data mining, Power BI dashboards, and deep learning.
+- **[Bachelor's Projects Portfolio](https://github.com/amirtamang12/Bachelors-Projects-Portfolio):** Foundational coursework in full-stack web development and software engineering.
+
+---
+
+### Tech Stack & Certifications
+
+**IT Support, Cloud & Microsoft**
+[https://img.shields.io/badge/Azure_(AZ--900]-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+[https://img.shields.io/badge/Power_Platform_(PL--900]-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+[https://img.shields.io/badge/Azure_AI_(AI--900]-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+[https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white]
+[https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white]
+[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white]
+
+**Languages, Data & Tools**
+[https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white]
+[https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white]
+[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
+[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white]
+[https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white]
+[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black]
+[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white]
+[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white]
+
+---
+
 ### GitHub Stats
 
-![Amir's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=amirtamang12&theme=dark&hide_border=true)
+[https://github-readme-streak-stats.herokuapp.com/?user=amirtamang12&theme=dark&hide_border=true]
 
-![Amir's Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=amirtamang12&layout=compact&theme=dark&hide_border=true)
+[https://github-readme-stats.shion.dev/api/top-langs/?username=amirtamang12&layout=compact&theme=dark&hide_border=true]
 
-![Amir's GitHub Stats](https://github-readme-stats.shion.dev/api?username=amirtamang12&show_icons=true&hide_border=true&theme=default)
+[https://github-readme-stats.shion.dev/api?username=amirtamang12&show_icons=true&hide_border=true&theme=default]
 
-### 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=amirtamang12&theme=radical&no-frame=true&no-bg=true&margin-w=15&v=1)](https://github.com/ryo-ma/github-profile-trophy)
-
-### My Contribution Snake 🐍
+### My Contribution Snake
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amirtamang12/amirtamang12/output/github-contribution-grid-snake-dark.svg">
@@ -26,47 +71,9 @@ Currently pursuing a Master's degree in Information Technology in Sydney, I buil
   </picture>
 </p>
 
-### 🌟 Featured Projects
-
-* **[Multimodal AI Resume Screener](https://github.com/amirtamang12/AI-Video-and-Text-Resume-Screener)** — An advanced AI-powered screening system capable of processing and analyzing both text-based documents and video inputs for automated candidate ranking.
-* **[Tech Asset Checkout System](https://github.com/amirtamang12/Tech-Asset-Checkout-System)** — A fully responsive, full-stack enterprise web application built with ASP.NET Core Razor Pages, Entity Framework, and Tailwind CSS, featuring role-based Identity authentication.
-* **[YOLOv5 Deep Learning Object Detection](https://github.com/amirtamang12/YOLOv5-Deep-Learning-Object-Detection)** — An end-to-end computer vision pipeline utilizing PyTorch, transfer learning, and custom dataset annotations to train and evaluate object detection models.
-* **[Healthcare Predictive Analytics Models](https://github.com/amirtamang12/Healthcare-Predictive-Analytics-Models)** — A machine learning pipeline utilizing Decision Trees and Logistic Regression to predict heart disease risk, complete with EDA and ethical AI evaluation.
-* **[Smart Collections Desktop App](https://github.com/amirtamang12/Smart-Collections-Desktop-App)** — A comprehensive media and notes management application engineered in Java with a custom JavaFX user interface and advanced object-oriented architecture.
-* **[Dockerized E-Commerce Platform](https://github.com/amirtamang12/Dockerized-ECommerce-Pets-Platform)** — Full-stack PHP/MySQL pet supply e-commerce platform engineered with Docker Compose for isolated, reproducible environment replication.
-
-### 📚 Architecture, Research & Portfolios
-* **[System Architecture & Business Reports](https://github.com/amirtamang12/academic-architecture-reports)** — A collection of technical writing, including strategic cloud migration planning, cyber security risk analysis, and software engineering architecture reports.
-* **[Master's Projects Portfolio](https://github.com/amirtamang12/Masters-Projects-Portfolio)** — Advanced coursework covering data mining, PowerBI visualizations, and deep learning.
-* **[Bachelor's Projects Portfolio](https://github.com/amirtamang12/Bachelors-Projects-Portfolio)** — Foundational coursework in full-stack web development and software engineering.
-
----
-
-### Tech Stack
-
-**Languages & Frameworks**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-**Data, AI & Machine Learning**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-018bff?style=for-the-badge&logo=neo4j&logoColor=white)
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-**Tools & Infrastructure**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
 ---
 
 ### Currently
 
-* **Learning/Building:** Advanced computer vision pipelines, full-stack .NET architectures, and proactive cybersecurity vulnerability assessments.
-* **Open to collaborating on:** Multimodal AI systems, RESTful API development, and data visualization dashboards.
+- **Seeking:** Entry-level IT Support, Level 1 Service Desk, ICT Support, or Junior Application Support roles in Adelaide, SA.
+- **Practising:** Windows administration, Active Directory, Microsoft 365 troubleshooting, and networking labs (DNS, DHCP, VLANs, routing, NAT).
